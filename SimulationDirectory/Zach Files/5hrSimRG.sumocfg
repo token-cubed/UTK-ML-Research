@@ -1,0 +1,7 @@
+<configuration>
+	<input>
+		<net-file value="Prototype.net.xml"/>
+		<additional-files value="Detectors.add.xml,laneE1.add.xml"/>
+		<route-files value="ProbVal.rou.xml"/>
+	</input>
+</configuration>

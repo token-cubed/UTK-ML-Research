@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+   <Input>
+      <net-file value="Junction8Experiment.net.xml"/>
+      <route-files value="Junc8West.rou.xml,Junc8South.rou.xml,Junc8East.rou.xml,Junc8North.rou.xml,2021-06-01WTJunc8.rou.xml,2021-06-01WLJunc8.rou.xml,2021-06-01NTJunc8.rou.xml,2021-06-01NLJunc8.rou.xml,2021-06-01STJunc8.rou.xml,2021-06-01SLJunc8.rou.xml,2021-06-01ETJunc8.rou.xml,2021-06-01ELJunc8.rou.xml"/>
+      <additional-files value="2021-06-01Junc8.add.xml"/>
+   </Input>
+   <Time>
+      <begin value="0"/>
+   </Time>
+   <Processing>
+      <time-to-teleport value="-1"/>
+   </Processing>
+</configuration>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 03/20/20 00:22:29 by Eclipse SUMO netedit Version 1.5.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\Zachariah\Documents\Russell_Code\bi-direction-multi-arrival-Agent_and_Model_learner\InfRd.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\Zachariah\Documents\Russell_Code\bi-direction-multi-arrival-Agent_and_Model_learner\InfRd.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="false"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.5"/>
+        <rectangular-lane-cut value="false"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="false"/>
+    </pedestrian>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<net version="1.3" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,0.00,17683.05,0.00" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":gneJ3_0" function="internal">
+        <lane id=":gneJ3_0_0" index="0" speed="13.89" length="0.10" shape="998.25,-1.60 998.25,-1.60"/>
+    </edge>
+    <edge id=":gneJ4_0" function="internal">
+        <lane id=":gneJ4_0_0" index="0" speed="13.89" length="0.10" shape="16568.25,-1.60 16568.25,-1.60"/>
+    </edge>
+
+    <edge id="entry" from="gneJ2" to="gneJ3" priority="-1">
+        <lane id="entry_0" index="0" speed="13.89" length="998.25" shape="0.00,-1.60 998.25,-1.60"/>
+    </edge>
+    <edge id="exit" from="gneJ4" to="gneJ5" priority="-1">
+        <lane id="exit_0" index="0" speed="13.89" length="1114.80" shape="16568.25,-1.60 17683.05,-1.60"/>
+    </edge>
+    <edge id="middle" from="gneJ3" to="gneJ4" priority="-1">
+        <lane id="middle_0" index="0" speed="13.89" length="15570.00" shape="998.25,-1.60 16568.25,-1.60"/>
+    </edge>
+
+    <junction id="gneJ2" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,-3.20"/>
+    <junction id="gneJ3" type="priority" x="998.25" y="0.00" incLanes="entry_0" intLanes=":gneJ3_0_0" shape="998.25,0.00 998.25,-3.20 998.25,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="gneJ4" type="priority" x="16568.25" y="0.00" incLanes="middle_0" intLanes=":gneJ4_0_0" shape="16568.25,0.00 16568.25,-3.20 16568.25,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="gneJ5" type="dead_end" x="17683.05" y="0.00" incLanes="exit_0" intLanes="" shape="17683.05,-3.20 17683.05,0.00"/>
+
+    <connection from="entry" to="middle" fromLane="0" toLane="0" via=":gneJ3_0_0" dir="s" state="M"/>
+    <connection from="middle" to="exit" fromLane="0" toLane="0" via=":gneJ4_0_0" dir="s" state="M"/>
+
+    <connection from=":gneJ3_0" to="middle" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":gneJ4_0" to="exit" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>

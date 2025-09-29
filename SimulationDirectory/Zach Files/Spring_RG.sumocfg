@@ -1,0 +1,7 @@
+<configuration>
+	<input>
+		<net-file value="Prototype.net.xml"/>
+		<additional-files value="SpringDetectors.add.xml,SpringE1.add.xml"/>
+		<route-files value="Springfield.rou.xml"/>
+	</input>
+</configuration>

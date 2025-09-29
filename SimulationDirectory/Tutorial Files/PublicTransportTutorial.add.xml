@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-15 11:38:09 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <!-- StoppingPlaces -->
+    <busStop id="bs_0" lane="E18_0" startPos="6.85" endPos="16.85"/>
+    <busStop id="bs_1" lane="E18_0" startPos="23.76" endPos="33.76"/>
+    <busStop id="bs_10" lane="E20_0" startPos="33.99" endPos="43.99"/>
+    <busStop id="bs_11" lane="E20_0" startPos="48.32" endPos="58.32"/>
+    <busStop id="bs_12" lane="E20_0" startPos="62.08" endPos="72.08"/>
+    <busStop id="bs_13" lane="E20_0" startPos="76.15" endPos="86.15"/>
+    <busStop id="bs_2" lane="E18_0" startPos="38.85" endPos="48.85"/>
+    <busStop id="bs_3" lane="E18_0" startPos="56.64" endPos="66.64"/>
+    <busStop id="bs_4" lane="E33_0" startPos="10.87" endPos="20.87"/>
+    <busStop id="bs_5" lane="E33_0" startPos="25.19" endPos="35.19"/>
+    <busStop id="bs_6" lane="E33_0" startPos="41.53" endPos="51.53"/>
+    <busStop id="bs_7" lane="E33_0" startPos="55.88" endPos="65.88"/>
+    <busStop id="bs_8" lane="E36_0" startPos="14.41" endPos="24.41"/>
+    <busStop id="bs_9" lane="E36_0" startPos="40.40" endPos="50.40"/>
+</additional>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 03/26/20 15:18:44 by Eclipse SUMO netedit Version 1.5.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="false"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.5"/>
+        <rectangular-lane-cut value="false"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="false"/>
+    </pedestrian>
+
+    <netedit>
+        <route-files value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\prototype.rou.xml"/>
+    </netedit>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <flow id="flow_0" begin="0.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_1" begin="0.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_2" begin="0.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_3" begin="0.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_4" begin="0.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_5" begin="0.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_6" begin="0.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_7" begin="0.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_8" begin="900.00" from="-gneE2" to="gneE1" number="250" probability="0.8"/>
+    <flow id="flow_9" begin="900.00" from="-gneE1" to="gneE2" number="250" probability="0.8"/>
+    <flow id="flow_10" begin="900.00" from="-gneE9" to="gneE8" number="250" probability="0.8"/>
+    <flow id="flow_11" begin="900.00" from="-gneE8" to="gneE9" number="250" probability="0.8"/>
+    <flow id="flow_12" begin="900.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="250" probability="0.8"/>
+    <flow id="flow_13" begin="900.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="250" probability="0.8"/>
+    <flow id="flow_14" begin="900.00" from="-gneE6" to="gneE5" number="250" probability="0.8"/>
+    <flow id="flow_15" begin="900.00" from="-gneE5" to="gneE6" number="250" probability="0.8"/>
+
+    <flow id="flow_16" begin="1800.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_17" begin="1800.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_18" begin="1800.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_19" begin="1800.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_20" begin="1800.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_21" begin="1800.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_22" begin="1800.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_23" begin="1800.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_24" begin="2700.00" from="-gneE2" to="gneE1" number="1000" probability="0.8"/>
+    <flow id="flow_25" begin="2700.00" from="-gneE1" to="gneE2" number="1000" probability="0.8"/>
+    <flow id="flow_26" begin="2700.00" from="-gneE9" to="gneE8" number="1000" probability="0.8"/>
+    <flow id="flow_27" begin="2700.00" from="-gneE8" to="gneE9" number="1000" probability="0.8"/>
+    <flow id="flow_28" begin="2700.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="1000" probability="0.8"/>
+    <flow id="flow_29" begin="2700.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="1000" probability="0.8"/>
+    <flow id="flow_30" begin="2700.00" from="-gneE6" to="gneE5" number="1000" probability="0.8"/>
+    <flow id="flow_31" begin="2700.00" from="-gneE5" to="gneE6" number="1000" probability="0.8"/>
+
+    <flow id="flow_32" begin="3600.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_33" begin="3600.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_34" begin="3600.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_35" begin="3600.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_36" begin="3600.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_37" begin="3600.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_38" begin="3600.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_39" begin="3600.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_40" begin="4500.00" from="-gneE2" to="gneE1" number="250" probability="0.8"/>
+    <flow id="flow_41" begin="4500.00" from="-gneE1" to="gneE2" number="250" probability="0.8"/>
+    <flow id="flow_42" begin="4500.00" from="-gneE9" to="gneE8" number="250" probability="0.8"/>
+    <flow id="flow_43" begin="4500.00" from="-gneE8" to="gneE9" number="250" probability="0.8"/>
+    <flow id="flow_44" begin="4500.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="1000" probability="0.8"/>
+    <flow id="flow_45" begin="4500.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="1000" probability="0.8"/>
+    <flow id="flow_46" begin="4500.00" from="-gneE6" to="gneE5" number="250" probability="0.8"/>
+    <flow id="flow_47" begin="4500.00" from="-gneE5" to="gneE6" number="250" probability="0.8"/>
+
+    <flow id="flow_48" begin="5400.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_49" begin="5400.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_50" begin="5400.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_51" begin="5400.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_52" begin="5400.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_53" begin="5400.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_54" begin="5400.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_55" begin="5400.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_56" begin="6300.00" from="-gneE2" to="gneE1" number="1000" probability="0.8"/>
+    <flow id="flow_57" begin="6300.00" from="-gneE1" to="gneE2" number="1000" probability="0.8"/>
+    <flow id="flow_58" begin="6300.00" from="-gneE9" to="gneE8" number="1000" probability="0.8"/>
+    <flow id="flow_59" begin="6300.00" from="-gneE8" to="gneE9" number="1000" probability="0.8"/>
+    <flow id="flow_60" begin="6300.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="250" probability="0.8"/>
+    <flow id="flow_61" begin="6300.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="250" probability="0.8"/>
+    <flow id="flow_62" begin="6300.00" from="-gneE6" to="gneE5" number="1000" probability="0.8"/>
+    <flow id="flow_63" begin="6300.00" from="-gneE5" to="gneE6" number="1000" probability="0.8"/>
+
+    <flow id="flow_64" begin="7200.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_65" begin="7200.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_66" begin="7200.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_67" begin="7200.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_68" begin="7200.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_69" begin="7200.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_70" begin="7200.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_71" begin="7200.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_72" begin="8100.00" from="-gneE2" to="gneE1" number="1000" probability="0.8"/>
+    <flow id="flow_73" begin="8100.00" from="-gneE1" to="gneE2" number="1000" probability="0.8"/>
+    <flow id="flow_74" begin="8100.00" from="-gneE9" to="gneE8" number="1000" probability="0.8"/>
+    <flow id="flow_75" begin="8100.00" from="-gneE8" to="gneE9" number="1000" probability="0.8"/>
+    <flow id="flow_76" begin="8100.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="250" probability="0.8"/>
+    <flow id="flow_77" begin="8100.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="250" probability="0.8"/>
+    <flow id="flow_78" begin="8100.00" from="-gneE6" to="gneE5" number="1000" probability="0.8"/>
+    <flow id="flow_79" begin="8100.00" from="-gneE5" to="gneE6" number="1000" probability="0.8"/>
+
+    <flow id="flow_80" begin="9000.00" from="-gneE2" to="gneE1" number="625" probability="0.8"/>
+    <flow id="flow_81" begin="9000.00" from="-gneE1" to="gneE2" number="625" probability="0.8"/>
+    <flow id="flow_82" begin="9000.00" from="-gneE9" to="gneE8" number="625" probability="0.8"/>
+    <flow id="flow_83" begin="9000.00" from="-gneE8" to="gneE9" number="625" probability="0.8"/>
+    <flow id="flow_84" begin="9000.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="625" probability="0.8"/>
+    <flow id="flow_85" begin="9000.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="625" probability="0.8"/>
+    <flow id="flow_86" begin="9000.00" from="-gneE6" to="gneE5" number="625" probability="0.8"/>
+    <flow id="flow_87" begin="9000.00" from="-gneE5" to="gneE6" number="625" probability="0.8"/>
+
+    <flow id="flow_88" begin="9900.00" from="-gneE2" to="gneE1" number="250" probability="0.8"/>
+    <flow id="flow_89" begin="9900.00" from="-gneE1" to="gneE2" number="250" probability="0.8"/>
+    <flow id="flow_90" begin="9900.00" from="-gneE9" to="gneE8" number="250" probability="0.8"/>
+    <flow id="flow_91" begin="9900.00" from="-gneE8" to="gneE9" number="250" probability="0.8"/>
+    <flow id="flow_92" begin="9900.00" from="gneE0" to="gneE7" via="gneE3 gneE4" number="1000" probability="0.8"/>
+    <flow id="flow_93" begin="9900.00" from="-gneE7" to="-gneE0" via="-gneE4 -gneE3" number="1000" probability="0.8"/>
+    <flow id="flow_94" begin="9900.00" from="-gneE6" to="gneE5" number="250" probability="0.8"/>
+    <flow id="flow_95" begin="9900.00" from="-gneE5" to="gneE6" number="250" probability="0.8"/>
+</routes>

@@ -1,0 +1,7 @@
+<configuration>
+	<input>
+		<net-file value="T:\GitStuff\bi-direction-multi-arrival\Prototype.net.xml"/>
+		<additional-files value="Detectors.add.xml,laneE1.add.xml"/>
+		<route-files value="NewVPHVal.rou.xml"/>
+	</input>
+</configuration>

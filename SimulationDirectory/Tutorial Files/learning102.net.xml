@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-11 17:01:12 by Eclipse SUMO netedit Version 1.20.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Users\jacob\Desktop\Simulation Directory\learning102.sumocfg"/>
+        <sumo-net-file value="C:\Users\jacob\Desktop\Simulation Directory\learning102.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\jacob\Desktop\Simulation Directory\learning102.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <netedit>
+        <new-network value="false"/>
+    </netedit>
+
+</configuration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-29.88,1.85,131.34,60.00" origBoundary="10000000000.00,10000000000.00,-10000000000.00,-10000000000.00" projParameter="!"/>
+
+    <edge id=":clusterJ2_J3_J6_0" function="internal">
+        <lane id=":clusterJ2_J3_J6_0_0" index="0" speed="13.89" length="12.73" shape="53.15,61.47 40.42,61.49"/>
+    </edge>
+    <edge id=":clusterJ2_J3_J6_1" function="internal">
+        <lane id=":clusterJ2_J3_J6_1_0" index="0" speed="6.83" length="10.24" shape="46.10,52.72 46.49,55.16 47.80,56.89 50.02,57.93 53.15,58.27"/>
+    </edge>
+    <edge id=":clusterJ2_J3_J6_2" function="internal">
+        <lane id=":clusterJ2_J3_J6_2_0" index="0" speed="13.89" length="12.73" shape="40.41,58.29 53.15,58.27"/>
+    </edge>
+
+    <edge id="-E0" from="J1" to="clusterJ2_J3_J6" priority="-1" shape="131.34,59.76 46.10,59.89">
+        <lane id="-E0_0" index="0" speed="13.89" length="78.19" shape="131.34,61.36 53.15,61.47"/>
+    </edge>
+    <edge id="-E0.85" from="clusterJ2_J3_J6" to="J0" priority="-1" shape="46.10,59.89 -29.88,60.00">
+        <lane id="-E0.85_0" index="0" speed="13.89" length="70.30" shape="40.42,61.49 -29.88,61.60"/>
+    </edge>
+    <edge id="E0" from="J0" to="clusterJ2_J3_J6" priority="-1" shape="-29.88,60.00 43.05,59.89">
+        <lane id="E0_0" index="0" speed="13.89" length="70.30" shape="-29.88,58.40 40.41,58.29"/>
+    </edge>
+    <edge id="E0.72" from="clusterJ2_J3_J6" to="J1" priority="-1" shape="43.05,59.89 131.34,59.76">
+        <lane id="E0.72_0" index="0" speed="13.89" length="78.19" shape="53.15,58.27 131.34,58.16"/>
+    </edge>
+    <edge id="E1" from="J5" to="clusterJ2_J3_J6" priority="-1" shape="45.57,1.85 44.44,55.58">
+        <lane id="E1_0" index="0" speed="13.89" length="50.85" shape="47.17,1.88 46.10,52.72"/>
+    </edge>
+
+    <tlLogic id="clusterJ2_J3_J6" type="static" programID="0" offset="0">
+        <phase duration="42" state="GrG"/>
+        <phase duration="3"  state="Gry"/>
+        <phase duration="42" state="GGr"/>
+        <phase duration="3"  state="Gyr"/>
+    </tlLogic>
+
+    <junction id="J0" type="dead_end" x="-29.88" y="60.00" incLanes="-E0.85_0" intLanes="" shape="-29.88,60.00 -29.87,63.20 -29.88,60.00"/>
+    <junction id="J1" type="dead_end" x="131.34" y="59.76" incLanes="E0.72_0" intLanes="" shape="131.34,59.76 131.34,56.56 131.34,59.76"/>
+    <junction id="J5" type="dead_end" x="45.57" y="1.85" incLanes="" intLanes="" shape="45.57,1.85 48.77,1.92"/>
+    <junction id="clusterJ2_J3_J6" type="traffic_light" x="44.53" y="58.45" incLanes="-E0_0 E1_0 E0_0" intLanes=":clusterJ2_J3_J6_0_0 :clusterJ2_J3_J6_1_0 :clusterJ2_J3_J6_2_0" shape="53.16,63.07 53.15,56.67 50.08,56.23 49.02,55.68 48.27,54.90 47.83,53.91 47.70,52.68 44.50,52.62 44.01,54.88 43.43,55.67 42.64,56.24 41.64,56.58 40.41,56.69 40.42,63.09">
+        <request index="0" response="000" foes="000" cont="0"/>
+        <request index="1" response="100" foes="100" cont="0"/>
+        <request index="2" response="000" foes="010" cont="0"/>
+    </junction>
+
+    <connection from="-E0" to="-E0.85" fromLane="0" toLane="0" via=":clusterJ2_J3_J6_0_0" tl="clusterJ2_J3_J6" linkIndex="0" dir="s" state="O"/>
+    <connection from="E0" to="E0.72" fromLane="0" toLane="0" via=":clusterJ2_J3_J6_2_0" tl="clusterJ2_J3_J6" linkIndex="2" dir="s" state="O"/>
+    <connection from="E1" to="E0.72" fromLane="0" toLane="0" via=":clusterJ2_J3_J6_1_0" tl="clusterJ2_J3_J6" linkIndex="1" dir="r" state="o"/>
+
+    <connection from=":clusterJ2_J3_J6_0" to="-E0.85" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":clusterJ2_J3_J6_1" to="E0.72" fromLane="0" toLane="0" dir="r" state="M"/>
+    <connection from=":clusterJ2_J3_J6_2" to="E0.72" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>

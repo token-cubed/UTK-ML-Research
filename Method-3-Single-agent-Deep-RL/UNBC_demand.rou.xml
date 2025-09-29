@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-07-09 18:06:54 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="Ego" maxSpeed="30.00" vClass="private" lcKeepRight="0.0" carFollowModel="IDM"/>
+    <vType id="Emergency" maxSpeed="50.00" vClass="emergency" carFollowModel="IDM"/>
+    <vType id="PassengerCars" maxSpeed="30.00" lcStrategic="0.0" lcKeepRight="0.0" carFollowModel="IDM"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="Pass0" type="PassengerCars" begin="0.00" departLane="0" departSpeed="random" color="grey" from="E0" to="E1" number="9" probability="0.33000000000000001554"/>
+    <flow id="Pass2" type="PassengerCars" begin="0.00" departLane="2" departSpeed="random" arrivalLane="2" color="grey" from="E0" to="E1" number="9" probability="0.33000000000000001554"/>
+    <trip id="EV" type="Emergency" depart="40.00" departLane="1" departSpeed="random" arrivalLane="1" color="white" from="E0" to="E1"/>
+    <trip id="Ego" type="Ego" depart="40.00" departLane="random" departPos="500.00" departSpeed="random" color="blue" from="E0" to="E1"/>
+</routes>

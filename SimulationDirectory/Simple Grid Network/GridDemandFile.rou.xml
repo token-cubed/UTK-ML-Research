@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-16 20:28:57 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="Bus" vClass="bus" color="0,128,128"/>
+    <vType id="DEFAULT_VEHTYPE" color="blue"/>
+    <vType id="GodCar" vClass="vip" impatience="1.00" lcStrategic="100" lcCooperative="0" lcSpeedGain="100" lcKeepRight="0" lcSublane="-5" lcOpposite="100" lcPushy="100" lcPushyGap="0" lcAssertive="100" lcImpatience="100" lcTimeToImpatience="0.001" lcLookaheadLeft="100" lcOvertakeRight="1.0" lcOvertakeDeltaSpeedFactor="1" jmCrossingGap="100" jmIgnoreFoeSpeed="1" jmIgnoreFoeProb="1" laneChangeModel="LC2013"/>
+    <vType id="Motorcycle" vClass="motorcycle" color="red"/>
+    <vType id="Standard"/>
+    <vType id="t_0"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="f_0" type="Standard" begin="0.00" departLane="free" color="blue" from="E3" to="E14" end="3600.00" vehsPerHour="50000.00000000000727595761"/>
+    <flow id="f_1" type="Motorcycle" begin="0.00" color="red" from="E3" to="E14" end="3600.00" vehsPerHour="4500"/>
+    <flow id="f_2" type="Bus" begin="0.00" departLane="free" color="0,128,128" from="E3" to="E14" end="3600.00" vehsPerHour="4500"/>
+    <flow id="f_3" type="Standard" begin="0.00" departLane="free" color="blue" from="E15" to="E10" end="3600.00" vehsPerHour="4500"/>
+    <flow id="f_4" type="Motorcycle" begin="0.00" departLane="free" color="red" from="E15" to="E10" end="3600.00" vehsPerHour="1000"/>
+    <flow id="f_5" type="Bus" begin="0.00" departLane="free" color="0,128,128" from="E15" to="E10" end="3600.00" vehsPerHour="400"/>
+    <flow id="f_7" type="Standard" begin="0.00" color="grey" from="E17" to="E7" end="3600.00" vehsPerHour="200"/>
+    <flow id="f_8" type="Standard" begin="0.00" color="green" from="E8" to="E19" end="3600.00" vehsPerHour="200"/>
+    <flow id="f_9" type="Standard" begin="0.00" color="grey" from="E21" to="E9" end="3600.00" vehsPerHour="200"/>
+    <trip id="t_0" type="GodCar" depart="50.00" departLane="free" color="255,155,0" from="E0" to="E7" via="E4 E5 E18 E12 E16 E5 E18 E12 E16 E7"/>
+</routes>

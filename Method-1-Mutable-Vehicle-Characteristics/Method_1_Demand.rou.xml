@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-18 12:40:22 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="Priority_Vehicle" maxSpeed="70.00" desiredMaxSpeed="3000.00" actionStepLength="1.00" vClass="vip" color="red" laneChangeModel="SL2015" lcStrategic="100" lcCooperative="-1" lcSpeedGain="100" lcKeepRight="0" lcPushy="1" lcAssertive="100" lcImpatience="1" lcTimeToImpatience="0.01" lcOvertakeRight="1" accel="3.00"/>
+    <vType id="Traffic_Flow" laneChangeModel="SL2015" lcCooperative="100"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="traffic_flow" type="Traffic_Flow" begin="0.00" departLane="free" departPos="free" fromJunction="J0" toJunction="J1" end="3600.00" vehsPerHour="50000.00000000000727595761"/>
+    <flow id="Priority_Car" type="Priority_Vehicle" begin="20.00" departLane="0" arrivalLane="4" color="red" fromJunction="J0" toJunction="J1" end="3600.00" vehsPerHour="100"/>
+    <flow id="Normal_Car" type="Traffic_Flow" begin="30.00" arrivalLane="4" color="green" fromJunction="J0" toJunction="J1" end="3600.00" vehsPerHour="100"/>
+</routes>

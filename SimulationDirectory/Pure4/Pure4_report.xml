@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-21 19:17:50 by Eclipse SUMO GUI Version 1.20.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="./Pure4Network.net.xml"/>
+        <route-files value="./Pure4Demand.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="./Pure4_report.xml"/>
+    </output>
+
+    <traci_server>
+        <remote-port value="8813"/>
+    </traci_server>
+
+    <gui_only>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="t_0" depart="0.00" departLane="E4_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="18.00" arrivalLane="E4_0" arrivalPos="200.00" arrivalSpeed="13.60" duration="18.00" routeLength="194.90" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="4.00" rerouteNo="1" devices="tripinfo_t_0 routing_t_0" vType="DEFAULT_VEHTYPE" speedFactor="1.06" vaporized=""/>
+    <tripinfo id="t_1" depart="0.00" departLane="E0_1" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="19.00" arrivalLane="E3_0" arrivalPos="50.00" arrivalSpeed="12.82" duration="19.00" routeLength="204.53" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.29" rerouteNo="1" devices="tripinfo_t_1 routing_t_1" vType="DEFAULT_VEHTYPE" speedFactor="0.94" vaporized=""/>
+</tripinfos>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 03/10/20 22:35:19 by Eclipse SUMO netedit Version 1.3.1
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <output>
+        <output-file value="T:\Google%20Drive\Business_Work\Sync_Work\Vehicle_MATLAB_Repository\Driver_folder_hell\Example\InfRd.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</configuration>
+-->
+
+<net version="1.3" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-4940.39,-923.86,12738.87,-723.06" origBoundary="10000000000.00,10000000000.00,-10000000000.00,-10000000000.00" projParameter="!"/>
+
+    <edge id=":gneJ3_0" function="internal">
+        <lane id=":gneJ3_0_0" index="0" speed="13.89" length="0.10" shape="-3942.97,-925.46 -3942.89,-925.46"/>
+    </edge>
+    <edge id=":gneJ4_0" function="internal">
+        <lane id=":gneJ4_0_0" index="0" speed="13.89" length="3.09" shape="11626.32,-795.54 11629.40,-795.34"/>
+    </edge>
+
+    <edge id="entry" from="gneJ2" to="gneJ3" priority="-1">
+        <lane id="entry_0" index="0" speed="13.89" length="998.26" shape="-4940.45,-886.15 -3942.97,-925.46"/>
+    </edge>
+    <edge id="exit" from="gneJ4" to="gneJ5" priority="-1">
+        <lane id="exit_0" index="0" speed="13.89" length="1111.82" shape="11629.40,-795.34 12738.97,-724.65"/>
+    </edge>
+    <edge id="middle" from="gneJ3" to="gneJ4" priority="-1">
+        <lane id="middle_0" index="0" speed="13.89" length="15569.76" shape="-3942.89,-925.46 11626.32,-795.54"/>
+    </edge>
+
+    <junction id="gneJ2" type="dead_end" x="-4940.39" y="-884.55" incLanes="" intLanes="" shape="-4940.39,-884.55 -4940.52,-887.74"/>
+    <junction id="gneJ3" type="priority" x="-3942.91" y="-923.86" incLanes="entry_0" intLanes=":gneJ3_0_0" shape="-3942.85,-923.86 -3942.83,-927.06 -3943.09,-927.05 -3942.96,-923.85">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="gneJ4" type="priority" x="11626.31" y="-793.94" incLanes="middle_0" intLanes=":gneJ4_0_0" shape="11629.30,-793.75 11629.51,-796.94 11626.34,-797.14 11626.31,-793.94">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="gneJ5" type="dead_end" x="12738.87" y="-723.06" incLanes="exit_0" intLanes="" shape="12739.07,-726.25 12738.87,-723.06"/>
+
+    <connection from="entry" to="middle" fromLane="0" toLane="0" via=":gneJ3_0_0" dir="s" state="M"/>
+    <connection from="middle" to="exit" fromLane="0" toLane="0" via=":gneJ4_0_0" dir="s" state="M"/>
+
+    <connection from=":gneJ3_0" to="middle" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":gneJ4_0" to="exit" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>

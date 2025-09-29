@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+   <Input>
+      <net-file value="C:\Users\jacob\Desktop\Simulation Directory\Zach Files\NegotiationMk2ActuatedComparison.net.xml"/>
+      <route-files value="C:\Users\jacob\Desktop\Simulation Directory\Zach Files\PredictiveTestbench.rou.xml"/>
+      <additional-files value="C:\Users\jacob\Desktop\Simulation Directory\Zach Files\Junc8ValidateSensorModified.add.xml,C:\Users\jacob\Desktop\Simulation Directory\Zach Files\V5ValidateSensor.add.xml"/>
+   </Input>
+   <Processing>
+      <time-to-teleport value="-1"/>
+   </Processing>
+   <Time>
+      <begin value="61200"/>
+   </Time>
+</configuration>

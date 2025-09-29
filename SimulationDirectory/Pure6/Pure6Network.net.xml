@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-22 20:28:54 by Eclipse SUMO netedit Version 1.20.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Users\jacob\Desktop\SimulationDirectory\Pure6\Pure6SUMOConfig.sumocfg"/>
+        <route-files value="C:\Users\jacob\Desktop\SimulationDirectory\Pure6\Pure6Demand.rou.xml"/>
+        <sumo-net-file value="C:\Users\jacob\Desktop\SimulationDirectory\Pure6\Pure6Network.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\jacob\Desktop\SimulationDirectory\Pure6\Pure6Network.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <netedit>
+        <new-network value="false"/>
+    </netedit>
+
+</configuration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-326.51,43.05,2080.01,43.05" origBoundary="10000000000.00,10000000000.00,-10000000000.00,-10000000000.00" projParameter="!"/>
+
+    <edge id="E0" from="J0" to="J1" priority="-1">
+        <lane id="E0_0" index="0" speed="100.00" length="2406.52" shape="-326.51,38.25 2080.01,38.25"/>
+        <lane id="E0_1" index="1" speed="100.00" length="2406.52" shape="-326.51,41.45 2080.01,41.45"/>
+    </edge>
+
+    <junction id="J0" type="dead_end" x="-326.51" y="43.05" incLanes="" intLanes="" shape="-326.51,43.05 -326.51,36.65"/>
+    <junction id="J1" type="dead_end" x="2080.01" y="43.05" incLanes="E0_0 E0_1" intLanes="" shape="2080.01,36.65 2080.01,43.05"/>
+
+</net>

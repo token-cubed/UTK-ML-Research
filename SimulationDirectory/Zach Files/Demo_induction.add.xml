@@ -1,0 +1,10 @@
+<additional>
+	<inductionloop id="eastloop1" lane ="gneE2" pos="-50" freq="10000" file="bugger.xml"/>
+	<inductionloop id="eastloop2" lane ="gneE27" pos="-50" freq="10000" file="bugger.xml"/>
+	<inductionloop id="eastloop3" lane ="gneE28" pos="-50" freq="10000" file="bugger.xml"/> 
+	<inductionloop id="northloop1" lane ="gneE7" pos="-50" freq="10000" file="bugger.xml"/>
+	<inductionloop id="northloop2" lane ="gneE7" pos="-50" freq="10000" file="bugger.xml"/>
+	<inductionloop id="northloop3" lane ="gneE7" pos="-50" freq="10000" file="bugger.xml"/>
+
+
+</additional>

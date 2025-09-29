@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-07-02 14:18:39 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="Normal" maxSpeed="25.00" lcKeepRight="0" accel="2.0"/>
+    <vType id="Priority" maxSpeed="35.00" lcStrategic="-1" lcCooperative="0" lcSpeedGain="0" lcKeepRight="0" lcSpeedGainRight="1" accel="4"/>
+    <vType id="keepRight" maxSpeed="25.00" lcKeepRight="1000" accel="2.0"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+   
+    <trip id="Cheeta" type="Priority" depart="0.00" departLane="2" departPos="0.00" departSpeed="34.9" color="red" from="E2" to="E3"/>
+    
+    <trip id="Zebra1" type="Normal" depart="0.00" departLane="2" departPos="250.00" departSpeed="24.9" from="E2" to="E3"/>
+    <trip id="Zebra2" type="Normal" depart="0.00" departLane="0" departPos="275.00" departSpeed="24.9" from="E2" to="E3"/>
+    <trip id="Zebra3" type="Normal" depart="0.00" departLane="1" departPos="300.00" departSpeed="24.9" from="E2" to="E3"/>
+    <trip id="Zebra4" type="Normal" depart="0.00" departLane="2" departPos="325.00" departSpeed="24.9" from="E2" to="E3"/>
+    <trip id="Zebra5" type="Normal" depart="0.00" departLane="1" departPos="350.00" departSpeed="24.9" from="E2" to="E3"/>
+    <trip id="Zebra6" type="Normal" depart="0.00" departLane="2" departPos="375.00" departSpeed="24.9" from="E2" to="E3"/>
+</routes>

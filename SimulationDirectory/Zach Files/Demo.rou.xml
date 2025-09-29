@@ -1,0 +1,9 @@
+<routes>
+	<vType id="car" type="passenger" length="5" accel="3.5" decel="2.2" sigma="1.0"/>
+	<flows>
+		<flow id="east" type="car" from="East_Entry" to="East_Exit" begin="0" end="900" number="25"/>
+		<flow id="north1" type="car" from="North_Entry_1" to="North_Exit_1" begin="10" end="900" number="25"/>
+		<flow id="north2" type="car" from="North_Entry_2" to="North_Exit_2" begin="25" end="900" number="20"/>
+		<flow id="north3" type="car" from="North_Entry_3" to="North_Exit_3" begin="50" end="900" number="24"/>
+	</flows>
+</routes>

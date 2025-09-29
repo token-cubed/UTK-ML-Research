@@ -1,0 +1,79 @@
+<routes>
+	<!-- First Two (2) Hours -->
+
+		<!-- Left Junction -->
+
+	<!-- North to South -->
+	<flow id="flow_0" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE2" to="gneE1" departLane="0"/>
+	<flow id="flow_1" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE2" to="gneE1" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_2" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE1" to="gneE2" departLane="0"/>
+	<flow id="flow_3" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE1" to="gneE2" departLane="1"/>
+
+		<!-- Middle Junction -->
+	<!-- North to South -->
+	<flow id="flow_4" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE8" to="gneE9" departLane="0"/>
+	<flow id="flow_5" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE8" to="gneE9" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_6" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE9" to="gneE8" departLane="0"/>
+	<flow id="flow_7" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE9" to="gneE8" departLane="1"/>
+
+		<!-- Right Junction -->
+	<!-- North to South -->
+	<flow id="flow_8" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE5" to="gneE6" departLane="0"/>
+	<flow id="flow_9" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE5" to="gneE6" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_10" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE6" to="gneE5" departLane="0"/>
+	<flow id="flow_11" begin="0.00" end="7200.00" VehsPerHour="180" number="360" from="-gneE6" to="gneE5" departLane="1"/>
+
+		<!-- EW Travel -->
+	<!-- West to East -->
+	<flow id="flow_12" begin="0.00" end="7200.00" VehsPerHour="700" number="1400" from="-gneE7" to="-gneE0" departLane="0"/>
+	<flow id="flow_13" begin="0.00" end="7200.00" VehsPerHour="700" number="1400" from="-gneE7" to="-gneE0" departLane="1"/>
+
+	<!-- East to West -->
+	<flow id="flow_14" begin="0.00" end="7200.00" VehsPerHour="700" number="1400" from="gneE0" to="gneE7" departLane="0"/>
+	<flow id="flow_15" begin="0.00" end="7200.00" VehsPerHour="700" number="1400" from="gneE0" to="gneE7" departLane="1"/>
+
+	<!-- Following Three (3) Hours -->
+
+		<!-- Left Junction -->
+
+	<!-- North to South -->
+	<flow id="flow_16" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE2" to="gneE1" departLane="0"/>
+	<flow id="flow_17" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE2" to="gneE1" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_18" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE1" to="gneE2" departLane="0"/>
+	<flow id="flow_19" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE1" to="gneE2" departLane="1"/>
+
+		<!-- Middle Junction -->
+	<!-- North to South -->
+	<flow id="flow_20" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE8" to="gneE9" departLane="0"/>
+	<flow id="flow_21" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE8" to="gneE9" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_22" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE9" to="gneE8" departLane="0"/>
+	<flow id="flow_23" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE9" to="gneE8" departLane="1"/>
+
+		<!-- Right Junction -->
+	<!-- North to South -->
+	<flow id="flow_24" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE5" to="gneE6" departLane="0"/>
+	<flow id="flow_25" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE5" to="gneE6" departLane="1"/>
+
+	<!-- South to North -->
+	<flow id="flow_26" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE6" to="gneE5" departLane="0"/>
+	<flow id="flow_27" begin="7200.00" end="18000.00" VehsPerHour="180" number="540" from="-gneE6" to="gneE5" departLane="1"/>
+
+		<!-- EW Travel -->
+	<!-- West to East -->
+	<flow id="flow_28" begin="7200.00" end="18000.00" VehsPerHour="900" number="2700" from="-gneE7" to="-gneE0" departLane="0"/>
+	<flow id="flow_29" begin="7200.00" end="18000.00" VehsPerHour="900" number="1400" from="-gneE7" to="-gneE0" departLane="1"/>
+
+	<!-- East to West -->
+	<flow id="flow_30" begin="7200.00" end="18000.00" VehsPerHour="900" number="2700" from="gneE0" to="gneE7" departLane="0"/>
+	<flow id="flow_31" begin="7200.00" end="18000.00" VehsPerHour="900" number="2700" from="gneE0" to="gneE7" departLane="1"/>
+</routes>

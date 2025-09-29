@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-15 10:55:11 by Eclipse SUMO netedit Version 1.20.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="myBus" vClass="bus"/>
+    <vType id="myMonsterTruck" length="30.00" maxSpeed="10.00" vClass="custom1" accel="0.3" decel="0.1"/>
+    <vType id="myMotorcycle" vClass="motorcycle"/>
+    <vType id="myTaxi" vClass="taxi"/>
+    <vType id="myTruck" vClass="truck"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <trip id="t_0" depart="0.00" from="E0" to="E48"/>
+
+
+
+
+
+
+    <flow id="f_111" type="myBus" begin="0.00" color="magenta" from="E0" to="E48" end="3600.00" vehsPerHour="30" >
+	<stop busStop = "bs_1" duration = "10" />
+	<stop busStop = "bs_5" duration = "15" />
+    </flow>
+  
+
+
+    <flow id="f_444" type="myBus" begin="0.00" from="E47" to="E2" end="3600.00" vehsPerHour="60" >
+	<stop busStop = "bs_8" duration = "11" />
+	<stop busStop = "bs_11" duration = "15" />
+    </flow>
+
+
+    <flow id="f_10" type="myTaxi" begin="0.00" color="white" from="E45" to="E39" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_11" type="myTaxi" begin="0.00" color="white" from="E16" to="E26" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_12" type="myTruck" begin="0.00" color="128,0,128" from="E47" to="E2" end="3600.00" vehsPerHour="60"/>
+    <flow id="f_13" type="myTruck" begin="0.00" color="128,0,128" from="E0" to="E39" end="3600.00" vehsPerHour="60"/>
+    <flow id="f_14" type="myTruck" begin="0.00" color="128,0,128" from="E27" to="E31" end="3600.00" vehsPerHour="60"/>
+    <flow id="f_15" type="myTruck" begin="0.00" color="128,0,128" from="E22" to="E25" end="3600.00" vehsPerHour="60"/>
+    <flow id="f_16" begin="0.00" color="cyan" from="E0" to="E48" end="3600.00" vehsPerHour="69.99941667152774016358"/>
+    <flow id="f_17" begin="0.00" color="cyan" from="E47" to="E2" end="3600.00" vehsPerHour="69.99941667152774016358"/>
+    <flow id="f_18" begin="0.00" color="cyan" from="E8" to="E3" end="3600.00" vehsPerHour="30"/>
+    <flow id="f_19" begin="0.00" color="cyan" from="E22" to="E26" end="3600.00" vehsPerHour="30"/>
+    <flow id="f_2" type="myMotorcycle" begin="0.00" color="red" from="E47" to="E2" end="3600.00" vehsPerHour="400"/>
+    <flow id="f_20" begin="0.00" color="cyan" from="E49" to="E46" end="3600.00" vehsPerHour="30"/>
+    <flow id="f_21" type="myTaxi" begin="0.00" color="green" from="E5" to="E9" end="3600.00" vehsPerHour="40"/>
+    <flow id="f_22" type="myMotorcycle" begin="0.00" color="0,128,128" from="E8" to="E3" end="3600.00" vehsPerHour="25"/>
+    <flow id="f_3" type="myMotorcycle" begin="0.00" color="red" from="E47" to="E39" via="E44 E37" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_4" type="myMotorcycle" begin="0.00" color="red" from="E22" to="E25" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_5" type="myMotorcycle" begin="0.00" color="red" from="E27" to="E31" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_6" type="myMotorcycle" begin="0.00" color="red" from="E49" to="E46" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_7" type="myMotorcycle" begin="0.00" color="red" from="E45" to="E48" end="3600.00" vehsPerHour="50"/>
+    <flow id="f_8" type="myTaxi" begin="0.00" color="white" from="E0" to="E48" end="3600.00" vehsPerHour="120"/>
+    <flow id="f_9" type="myTaxi" begin="0.00" color="white" from="E47" to="E2" end="3600.00" vehsPerHour="120"/>
+
+
+    <flow id="f_333" type="myBus" begin="5.00" color="white" from="E0" to="E48" end="3600.00" vehsPerHour="30" >
+	<stop busStop = "bs_3" duration = "15" />
+	<stop busStop = "bs_7" duration = "10" />
+    </flow>
+
+    <flow id="f_000" type="myBus" begin="20.00" from="E0" to="E48" end="3600.00" vehsPerHour="30" >
+	<stop busStop = "bs_0" duration = "10" />
+	<stop busStop = "bs_4" duration = "15" />
+    </flow>
+
+    <flow id="f_555" type="myBus" begin="25.00" color="green" from="E47" to="E2" end="3600.00" vehsPerHour="60" >
+	<stop busStop = "bs_9" duration = "11" />
+	<stop busStop = "bs_13" duration = "15" />
+    </flow>
+
+    <flow id="f_222" type="myBus" begin="30.00" color="blue" from="E0" to="E48" end="3600.00" vehsPerHour="30" >
+	<stop busStop = "bs_2" duration = "20" />
+	<stop busStop = "bs_6" duration = "10" />
+    </flow>
+
+</routes>

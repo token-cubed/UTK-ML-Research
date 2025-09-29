@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2024-06-21 18:36:34 by Eclipse SUMO sumo Version 1.20.0
+-->
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="Pure3Network.net.xml"/>
+        <route-files value="Pure3Demand.rou.xml"/>
+        <junction-taz value="true"/>
+    </input>
+	
+	<output>
+        <tripinfo-output value="Pure3_report.xml"/>
+    </output>
+
+</configuration>

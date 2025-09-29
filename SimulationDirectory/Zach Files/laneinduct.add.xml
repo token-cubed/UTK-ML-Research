@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 03/25/20 15:51:27 by Eclipse SUMO netedit Version 1.5.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="false"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.5"/>
+        <rectangular-lane-cut value="false"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="false"/>
+    </pedestrian>
+
+    <netedit>
+        <additional-files value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\laneinduct.add.xml"/>
+    </netedit>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <e2Detector id="e2Detector_-gneE1_0_12" lane="-gneE1_0" pos="279.43" length="10.00" freq="900.00" file="e2Detector_-gneE1_0_12.xml"/>
+    <e2Detector id="e2Detector_-gneE1_1_13" lane="-gneE1_1" pos="279.60" length="10.00" freq="900.00" file="e2Detector_-gneE1_1_13.xml"/>
+    <e2Detector id="e2Detector_-gneE2_0_8" lane="-gneE2_0" pos="278.80" length="10.00" freq="900.00" file="e2Detector_-gneE2_0_8.xml"/>
+    <e2Detector id="e2Detector_-gneE2_1_9" lane="-gneE2_1" pos="278.97" length="10.00" freq="900.00" file="e2Detector_-gneE2_1_9.xml"/>
+    <e2Detector id="e2Detector_-gneE3_0_10" lane="-gneE3_0" pos="268.51" length="10.00" freq="900.00" file="e2Detector_-gneE3_0_10.xml"/>
+    <e2Detector id="e2Detector_-gneE3_1_11" lane="-gneE3_1" pos="268.51" length="10.00" freq="900.00" file="e2Detector_-gneE3_1_11.xml"/>
+    <e2Detector id="e2Detector_-gneE4_0_18" lane="-gneE4_0" pos="268.55" length="10.00" freq="900.00" file="e2Detector_-gneE4_0_18.xml"/>
+    <e2Detector id="e2Detector_-gneE4_1_19" lane="-gneE4_1" pos="268.79" length="10.00" freq="900.00" file="e2Detector_-gneE4_1_19.xml"/>
+    <e2Detector id="e2Detector_-gneE5_0_0" lane="-gneE5_0" pos="279.21" length="10.00" freq="900.00" file="e2Detector_-gneE5_0_0.xml"/>
+    <e2Detector id="e2Detector_-gneE5_1_1" lane="-gneE5_1" pos="279.43" length="10.00" freq="900.00" file="e2Detector_-gneE5_1_1.xml"/>
+    <e2Detector id="e2Detector_-gneE6_0_4" lane="-gneE6_0" pos="279.21" length="10.00" freq="900.00" file="e2Detector_-gneE6_0_4.xml"/>
+    <e2Detector id="e2Detector_-gneE6_1_5" lane="-gneE6_1" pos="279.53" length="10.00" freq="900.00" file="e2Detector_-gneE6_1_5.xml"/>
+    <e2Detector id="e2Detector_-gneE7_0_2" lane="-gneE7_0" pos="279.17" length="10.00" freq="900.00" file="e2Detector_-gneE7_0_2.xml"/>
+    <e2Detector id="e2Detector_-gneE7_1_3" lane="-gneE7_1" pos="279.06" length="10.00" freq="900.00" file="e2Detector_-gneE7_1_3.xml"/>
+    <e2Detector id="e2Detector_-gneE8_0_16" lane="-gneE8_0" pos="279.17" length="10.00" freq="900.00" file="e2Detector_-gneE8_0_16.xml"/>
+    <e2Detector id="e2Detector_-gneE8_1_17" lane="-gneE8_1" pos="279.17" length="10.00" freq="900.00" file="e2Detector_-gneE8_1_17.xml"/>
+    <e2Detector id="e2Detector_-gneE9_0_20" lane="-gneE9_0" pos="278.75" length="10.00" freq="900.00" file="e2Detector_-gneE9_0_20.xml"/>
+    <e2Detector id="e2Detector_-gneE9_1_21" lane="-gneE9_1" pos="279.10" length="10.00" freq="900.00" file="e2Detector_-gneE9_1_21.xml"/>
+    <e2Detector id="e2Detector_gneE0_0_14" lane="gneE0_0" pos="279.04" length="10.00" freq="900.00" file="e2Detector_gneE0_0_14.xml"/>
+    <e2Detector id="e2Detector_gneE0_1_15" lane="gneE0_1" pos="278.96" length="10.00" freq="900.00" file="e2Detector_gneE0_1_15.xml"/>
+    <e2Detector id="e2Detector_gneE3_0_22" lane="gneE3_0" pos="268.68" length="10.00" freq="900.00" file="e2Detector_gneE3_0_22.xml"/>
+    <e2Detector id="e2Detector_gneE3_1_23" lane="gneE3_1" pos="268.92" length="10.00" freq="900.00" file="e2Detector_gneE3_1_23.xml"/>
+    <e2Detector id="e2Detector_gneE4_0_6" lane="gneE4_0" pos="268.86" length="10.00" freq="900.00" file="e2Detector_gneE4_0_6.xml"/>
+    <e2Detector id="e2Detector_gneE4_1_7" lane="gneE4_1" pos="268.64" length="10.00" freq="900.00" file="e2Detector_gneE4_1_7.xml"/>
+</additional>

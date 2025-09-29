@@ -1,0 +1,11 @@
+None of these agents exhibit ideal behavior. 
+
+I have a few ideas on how you might train an agent that performs better. 
+
+1. More training time - 1,000 to 3,000 episodes is really not enough for the Q values to converge. Try more - like 10,000 or 20,000. Doing this on a computer with an advanced graphics card will save you A LOT of time vs. doing this on your laptop. 
+
+2. Different neural network architecture— The network architecture I used (within the neural_net folder) is very simplistic, while the network the Single-agent UNBC authors chose is the Dueling Deep Q, which may perform better. In the literature review folder, I included a paper that describes how to make this architecture. 
+
+3. Changes to the hyperparameters. Try changing the learning rate, epsilon decay, minibatch sampling size etc. to see if the trainings improve. MATLAB has a feature called experiment manager that trains multiple neural networks with different combinations of hyperparameters and tells you which one is best. You might consider looking into this. 
+
+4. Changes to reward structure. The current reward structure follows what was outlined in the Single-agent UNBC paper with a slight modification. 

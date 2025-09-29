@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 03/27/20 08:47:19 by Eclipse SUMO netedit Version 1.5.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\Prototype.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="false"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.5"/>
+        <rectangular-lane-cut value="false"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="false"/>
+    </pedestrian>
+
+    <netedit>
+        <additional-files value="C:\Users\Zachariah\Documents\Special_Test\ActObsJunc\laneE1.add.xml"/>
+    </netedit>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <e1Detector id="e1Detector_0" lane="gneE2_1" pos="2.84" freq="900.00" file="e1Detector_0.xml"/>
+    <e1Detector id="e1Detector_1" lane="gneE2_0" pos="2.92" freq="900.00" file="e1Detector_1.xml"/>
+    <e1Detector id="e1Detector_10" lane="gneE4_1" pos="2.26" freq="900.00" file="e1Detector_10.xml"/>
+    <e1Detector id="e1Detector_11" lane="gneE4_0" pos="1.94" freq="900.00" file="e1Detector_11.xml"/>
+    <e1Detector id="e1Detector_12" lane="gneE9_1" pos="1.68" freq="900.00" file="e1Detector_12.xml"/>
+    <e1Detector id="e1Detector_13" lane="gneE9_0" pos="1.68" freq="900.00" file="e1Detector_13.xml"/>
+    <e1Detector id="e1Detector_14" lane="-gneE3_1" pos="2.27" freq="900.00" file="e1Detector_14.xml"/>
+    <e1Detector id="e1Detector_15" lane="-gneE3_0" pos="2.16" freq="900.00" file="e1Detector_15.xml"/>
+    <e1Detector id="e1Detector_16" lane="gneE5_1" pos="2.95" freq="900.00" file="e1Detector_16.xml"/>
+    <e1Detector id="e1Detector_17" lane="gneE5_0" pos="2.68" freq="900.00" file="e1Detector_17.xml"/>
+    <e1Detector id="e1Detector_18" lane="gneE7_1" pos="1.51" freq="900.00" file="e1Detector_18.xml"/>
+    <e1Detector id="e1Detector_19" lane="gneE7_0" pos="1.69" freq="900.00" file="e1Detector_19.xml"/>
+    <e1Detector id="e1Detector_2" lane="gneE3_1" pos="3.11" freq="900.00" file="e1Detector_2.xml"/>
+    <e1Detector id="e1Detector_20" lane="gneE6_1" pos="2.22" freq="900.00" file="e1Detector_20.xml"/>
+    <e1Detector id="e1Detector_21" lane="gneE6_0" pos="2.13" freq="900.00" file="e1Detector_21.xml"/>
+    <e1Detector id="e1Detector_22" lane="-gneE4_1" pos="2.86" freq="900.00" file="e1Detector_22.xml"/>
+    <e1Detector id="e1Detector_23" lane="-gneE4_0" pos="2.68" freq="900.00" file="e1Detector_23.xml"/>
+    <e1Detector id="e1Detector_3" lane="gneE3_0" pos="3.19" freq="900.00" file="e1Detector_3.xml"/>
+    <e1Detector id="e1Detector_4" lane="gneE1_1" pos="2.62" freq="900.00" file="e1Detector_4.xml"/>
+    <e1Detector id="e1Detector_5" lane="gneE1_0" pos="2.54" freq="900.00" file="e1Detector_5.xml"/>
+    <e1Detector id="e1Detector_6" lane="-gneE0_1" pos="1.95" freq="900.00" file="e1Detector_6.xml"/>
+    <e1Detector id="e1Detector_7" lane="-gneE0_0" pos="2.03" freq="900.00" file="e1Detector_7.xml"/>
+    <e1Detector id="e1Detector_8" lane="gneE8_1" pos="2.21" freq="900.00" file="e1Detector_8.xml"/>
+    <e1Detector id="e1Detector_9" lane="gneE8_0" pos="2.31" freq="900.00" file="e1Detector_9.xml"/>
+</additional>

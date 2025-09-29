@@ -1,0 +1,7 @@
+<configuration>
+	<input>
+		<net-file value="C:\Users\Zachariah\Documents\Github Iterations\Iteration 3\bi-direction-multi-arrival-RewardsUpdate\Prototype.net.xml"/>
+		<additional-files value="Detectors.add.xml,laneE1.add.xml"/>
+		<route-files value="NewVPHVal.rou.xml"/>
+	</input>
+</configuration>

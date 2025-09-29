@@ -1,0 +1,36 @@
+clear all
+close all
+clc
+
+import traci.constants
+
+% Get the filename of the example scenario
+[scenarioPath,~,~] = fileparts(which(mfilename));
+% scenarioPath = [scenarioPath '\inter_palmas'];
+cd(scenarioPath);
+
+traci.start('sumo-gui -c ./Pure5SUMOConfig.sumocfg --start');
+
+duration =  57;
+
+vehicleName = 'Zebra';
+
+
+position1 = zeros(duration, 2);
+
+
+for step = 1: duration
+    traci.simulation.step();
+    vehicle_ids = traci.vehicle.getIDList();
+    
+    if ismember(vehicleName, vehicle_ids)
+        position(step,:) = traci.vehicle.getPosition(vehicleName);
+    else
+        position(step,:) = [NaN, NaN];
+    end
+    disp(['Step: ', num2str(step), ', Position: ', num2str(position(step, :))]);
+
+
+end
+
+traci.close();
